@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products | Super Paper Products</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="logo" href="index.html">Super Paper Products</a>
+      <nav>
+        <a href="index.html" >Home</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="about.html" >About</a>
+        <a href="contact.html" >Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <h1 class="page-title">Our Products</h1>
+      <p class="center">Ask us about sizes, GSM and bulk rates.</p>
+      <div class="grid">
+
+        <!-- TO ADD A PRODUCT: copy one whole <div class="box"> ... </div> block, paste it below,
+             then change the title and the description. -->
+
+        <div class="box">
+          <h3>A4 Sheets</h3>
+          <p>Ask us about GSM and bulk rates.</p>
+        </div>
+
+        <div class="box">
+          <h3>A3 Sheets</h3>
+          <p>Ask us about GSM and bulk rates.</p>
+        </div>
+
+        <div class="box">
+          <h3>Art Card</h3>
+          <p>250 GSM.</p>
+        </div>
+
+        <div class="box">
+          <h3>Butter Paper</h3>
+          <p>Translucent paper.</p>
+        </div>
+
+        <div class="box">
+          <h3>Ivory Board</h3>
+          <p>Textured board.</p>
+        </div>
+
+      </div>
+      <p class="center"><a class="button" href="contact.html">Contact Us</a></p>
+    </div>
+  </section>
+</body></html>
