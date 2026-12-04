@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Super Paper Products</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="logo" href="index.html">Super Paper Products</a>
+      <nav>
+        <a href="index.html" >Home</a>
+        <a href="products.html" >Products</a>
+        <a href="about.html" >About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <div class="container narrow">
+      <h1 class="page-title">Contact Us</h1>
+      <address>
+        <strong>Super Paper Products</strong><br>
+        G-193, Shop No 2<br>
+        Naraina Vihar, New Delhi 28
+      </address>
+      <p>Visit our shop in Naraina Vihar, or get in touch to ask about products and bulk rates.</p>
+      <!-- When you have the owner's details, add them here, for example:
+           Phone: <a href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a>
+           Email: <a href="mailto:name@example.com">name@example.com</a> -->
+    </div>
+  </section>
+
+</body></html>
