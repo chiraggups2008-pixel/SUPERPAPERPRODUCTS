@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Super Paper Products</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="logo" href="index.html">Super Paper Products</a>
+      <nav>
+        <a href="index.html" >Home</a>
+        <a href="products.html" >Products</a>
+        <a href="about.html" class="active">About</a>
+        <a href="contact.html" >Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <div class="container narrow">
+      <h1 class="page-title">About Us</h1>
+      <img src="images/paper-stock.jpg" alt="Stacks of coated paper at Super Paper Products">
+      <!-- WRITE YOUR OWN TEXT HERE after interviewing the owner (history, what makes the shop special) -->
+      <p>Super Paper Products supplies quality paper and packaging materials to businesses in Delhi. We stock a wide selection of paper types and finishes, offer wholesale rates for bulk orders, and deliver across Delhi and surrounding areas.</p>
+      <p>Visit our shop in Naraina Vihar, New Delhi.</p>
+    </div>
+  </section>
+</body></html>
