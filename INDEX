@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Super Paper Products</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="logo" href="index.html">Super Paper Products</a>
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="products.html" >Products</a>
+        <a href="about.html" >About</a>
+        <a href="contact.html" >Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO: the big first section. Change the text below. -->
+  <div class="hero">
+    <div class="container">
+      <h1>The Art of Paper</h1>
+      <p>Quality paper and packaging materials for your business needs, from Naraina Vihar, New Delhi.</p>
+      <a class="button" href="products.html">View Products</a>
+      <a class="button outline" href="contact.html">Contact Us</a>
+      <img class="hero-photo" src="images/shop-front.jpg" alt="Super Paper Products shop front in Naraina Vihar">
+    </div>
+  </div>
+
+  <!-- THREE REASONS: copy a <div class="box"> block to add more -->
+  <section class="grey">
+    <div class="container">
+      <h2>Why Choose Us</h2>
+      <div class="grid">
+        <div class="box"><h3>Wide Selection</h3><p>Paper types and finishes for all your needs.</p></div>
+        <div class="box"><h3>Wholesale Rates</h3><p>Competitive pricing for bulk orders and regular business customers.</p></div>
+        <div class="box"><h3>Quick Delivery</h3><p>Delivery across Delhi and surrounding areas.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POPULAR PRODUCTS -->
+  <section>
+    <div class="container">
+      <h2>Popular Products</h2>
+      <div class="grid">
+        <div class="box"><h3>Art Card</h3><p>250 GSM</p></div>
+        <div class="box"><h3>Butter Paper</h3><p>Translucent</p></div>
+        <div class="box"><h3>Ivory Board</h3><p>Textured</p></div>
+      </div>
+      <p class="center"><a class="button" href="products.html">See All Products</a></p>
+    </div>
+  </section>
+</body></html>
